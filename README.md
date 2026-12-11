@@ -28,6 +28,8 @@ controllers:
       port: 10001                     # Port to listen for connections. Default: 10001
 ```
 
+The controller serves one Stellarium at a time: a new connection replaces the previous one.
+
 ## Stellarium Configuration
 
 In [Stellarium](https://stellarium.org/), add a telescope:
