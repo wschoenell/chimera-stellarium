@@ -1,4 +1,5 @@
-# SPDX-FileCopyrightText: 2006-present William Schoenell <wschoenell@gmail.com>
+# SPDX-FileCopyrightText: 2009-present Paulo Henrique Silva <ph.silva@gmail.com>
+# SPDX-FileCopyrightText: 2015-present William Schoenell <wschoenell@gmail.com>
 # SPDX-License-Identifier: GPL-2.0-or-later
 """Controller implementing the Stellarium telescope-control TCP protocol."""
 
@@ -96,7 +97,7 @@ class StellariumServer(socketserver.ThreadingMixIn, socketserver.TCPServer):
 class Stellarium(ChimeraObject):
     __config__ = {
         "telescope": "/Telescope/0",
-        "position_update_frequency": 2,
+        "position_update_frequency": 1,
         "hostname": "localhost",
         "port": 10001,
     }
